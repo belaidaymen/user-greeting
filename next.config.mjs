@@ -8,6 +8,9 @@ const nextConfig = {
   // Plain <img> tags (not next/image) to keep the original markup byte-for-byte.
   images: { unoptimized: true },
   trailingSlash: true,
+  // Allow the sandbox live-preview origin to use the Next.js dev server
+  // (HMR websocket + dev resources) during development.
+  allowedDevOrigins: ["*.e2b.app"],
 };
 
 export default nextConfig;
