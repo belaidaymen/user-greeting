@@ -1,4 +1,5 @@
 /* eslint-disable */
+import Link from "next/link";
 const iconPaths = {
     p10fcf00:
       "M8.302 8.078L13.398 14H12.194L7.77 8.848L4.228 14H0.154L5.502 6.216L0.154 0H1.358L6.034 5.432L9.772 0H13.846L8.302 8.078ZM6.65 6.146L6.104 6.93L1.792 13.09H3.654L12.194 0.868H10.346L6.65 6.146Z",
@@ -3866,7 +3867,9 @@ function _n6() {
   return (
     <div className="absolute h-[24.36px] left-[14px] right-0 top-0" data-name="Item">
       <div className="-translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Ubuntu:Regular',sans-serif] h-[16px] justify-center leading-[0] left-0 not-italic text-[#737578] text-[14px] top-[12px] w-[58.94px]">
-        <p className="leading-[24.36px]">About Us</p>
+        <Link href="/about" className="leading-[24.36px]">
+          About Us
+        </Link>
       </div>
       <_t6 />
     </div>
@@ -4198,7 +4201,9 @@ function N6() {
   return (
     <div className="absolute h-[49px] left-[69.61px] top-0 w-[96.34px]" data-name="Item → Link">
       <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Ubuntu:Medium',sans-serif] h-[16px] justify-center leading-[0] left-[calc(50%+0.15px)] not-italic text-[#737578] text-[14px] text-center top-[24px] uppercase w-[68.645px]">
-        <p className="leading-[21px]">About Us</p>
+        <Link href="/about" className="leading-[21px]">
+          About Us
+        </Link>
       </div>
       <_w6 />
     </div>
@@ -4212,7 +4217,9 @@ function _b6() {
         data-name="Background"
       />
       <div className="-translate-x-1/2 -translate-y-1/2 [word-break:break-word] absolute flex flex-col font-['Ubuntu:Medium',sans-serif] h-[16px] justify-center leading-[0] left-[calc(50%+0.16px)] not-italic text-[#383a3e] text-[14px] text-center top-[24px] uppercase w-[41.937px]">
-        <p className="leading-[21px]">Home</p>
+        <Link href="/" className="leading-[21px]">
+          Home
+        </Link>
       </div>
     </div>
   );
