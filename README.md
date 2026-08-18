@@ -53,4 +53,3 @@ original, at the same `/user-greeting/` path.
 | --------------- | ------------------------------- |
 | `npm run dev`   | Start the Next.js dev server    |
 | `npm run build` | Static-export the site to `out` |
-| `npm run lint`  | Lint (ESLint via Next)          |
